@@ -23,6 +23,23 @@
         </div>
       </header>
 
+      <button id="dynamicIsland" class="dynamic-island" type="button" aria-label="Open Dynamic Island" aria-expanded="false">
+        <span class="island-summary">
+          <span class="island-orb">N</span>
+          <span id="islandTitle" class="island-title">Nexus</span>
+        </span>
+        <span id="islandExpanded" class="island-expanded" aria-hidden="true">
+          <span class="island-copy">
+            <strong id="islandDetailTitle">Desktop ready</strong>
+            <small id="islandDetailText">All systems operational</small>
+          </span>
+          <span class="island-actions">
+            <button id="islandAction" type="button" title="Open active app">↗</button>
+            <button id="islandDismiss" type="button" title="Dismiss">×</button>
+          </span>
+        </span>
+      </button>
+
       <section id="desktopIcons" class="desktop-icons" aria-label="Applications"></section>
       <section id="windowLayer" class="window-layer" aria-live="polite"></section>
       <nav id="taskbar" class="taskbar" aria-label="Running applications"></nav>
@@ -34,6 +51,10 @@
           </div>
           <button id="startClose" class="icon-button" type="button" aria-label="Close start menu">&times;</button>
         </div>
+        <label class="start-search">
+          <span aria-hidden="true">⌕</span>
+          <input id="startSearch" type="search" placeholder="Search applications" autocomplete="off" />
+        </label>
         <div id="startApps" class="start-apps"></div>
       </nav>
     </main>

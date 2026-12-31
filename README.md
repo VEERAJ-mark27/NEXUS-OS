@@ -21,6 +21,18 @@ Open `http://127.0.0.1:4173`.
 - **Settings:** change the accent color and desktop wallpaper.
 - **Calculator:** perform basic arithmetic.
 - **Browser:** navigate to web addresses and use embedded quick links.
+- **Textpad:** edit and automatically save text documents locally.
+- **Draw:** draw, erase, change brush settings, and save canvas artwork.
+- **Music:** play a local synthesized demo track with media controls.
+
+## Desktop features
+
+- Searchable application launcher
+- Dynamic Island notifications and application status
+- Running-app taskbar
+- Desktop context menu
+- Alt+Tab window switching
+- Notification service and application search service
 
 ## Window controls
 

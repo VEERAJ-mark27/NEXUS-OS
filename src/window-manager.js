@@ -130,6 +130,7 @@ export class WindowManager {
   focus(windowElement) {
     this.topZ += 1;
     windowElement.style.zIndex = String(this.topZ);
+    this.onChange();
   }
 
   minimize(id) {
