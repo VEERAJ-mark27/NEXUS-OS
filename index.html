@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#07111f" />
+    <title>Nexus OS</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <main id="desktop" class="desktop" aria-label="Nexus OS desktop">
+      <header class="topbar">
+        <button class="brand" id="brandButton" type="button" aria-label="Open start menu">
+          <span class="brand-mark">N</span>
+          <span>NEXUS</span>
+        </button>
+        <div class="topbar-status">
+          <span id="networkStatus" class="network-status" title="Network status">
+            <span class="network-dot"></span>
+            <span>Online</span>
+          </span>
+          <time id="clock"></time>
+        </div>
+      </header>
+
+      <section id="desktopIcons" class="desktop-icons" aria-label="Applications"></section>
+      <section id="windowLayer" class="window-layer" aria-live="polite"></section>
+      <nav id="taskbar" class="taskbar" aria-label="Running applications"></nav>
+      <nav id="startMenu" class="start-menu" aria-label="Start menu" hidden>
+        <div class="start-heading">
+          <div>
+            <span class="eyebrow">NEXUS OS</span>
+            <strong>Applications</strong>
+          </div>
+          <button id="startClose" class="icon-button" type="button" aria-label="Close start menu">&times;</button>
+        </div>
+        <div id="startApps" class="start-apps"></div>
+      </nav>
+    </main>
+    <script type="module" src="./src/app.js"></script>
+  </body>
+</html>

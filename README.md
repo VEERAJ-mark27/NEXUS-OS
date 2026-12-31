@@ -1,97 +1,40 @@
 # NEXUS-OS
 
-## Overview
+NEXUS-OS is a dependency-free browser-based desktop environment with a reusable
+window manager and modular built-in applications.
 
-NEXUS-OS is the name of this repository. At the time of this initial setup, the
-repository contains no application source code or project specification, so its
-intended purpose and user-facing behavior are not yet confirmed.
+## Run
 
-## Current state
-
-- **Verified functionality:** No software functionality is implemented in the
-  repository yet.
-- **Technology stack:** Unknown; no source files, dependency manifests, or
-  framework/build configuration are present.
-- **Development status:** Initial repository/documentation setup.
-- **License:** No license has been confirmed or added. All rights remain with
-  the applicable copyright holder; do not assume the code is open source.
-
-## Prerequisites
-
-- Git, to clone and inspect the repository.
-- A terminal or shell.
-
-There are no language runtimes or package managers required by the current
-repository contents.
-
-## Installation
-
-Clone the repository:
+Use Node.js 18 or newer:
 
 ```sh
-git clone https://github.com/VEERAJ-mark27/NEXUS-OS.git
-cd NEXUS-OS
+npm start
 ```
 
-There are currently no dependencies to install.
+Open `http://127.0.0.1:4173`.
 
-## Running the project
+## Built-in applications
 
-There is no application entry point or run command yet. This repository
-currently contains documentation and repository configuration only.
+- **File Manager:** browse folders and create new folders in local browser storage.
+- **Notes:** create and persist notes locally.
+- **Terminal:** run built-in commands such as `help`, `ls`, `date`, `echo`, and `clear`.
+- **Settings:** change the accent color and desktop wallpaper.
+- **Calculator:** perform basic arithmetic.
+- **Browser:** navigate to web addresses and use embedded quick links.
 
-## Usage
+## Window controls
 
-Browse the documentation in [`docs/README.md`](docs/README.md). Until a product
-scope and implementation exist, there is no application behavior to use.
+Windows support dragging, resizing, minimizing, maximizing, restoring, closing,
+focus changes, z-index ordering, and simultaneous instances. Minimized windows
+are restored from the dock at the bottom of the desktop.
 
-## Configuration
+## Persistence
 
-No application configuration or environment variables are defined. Do not add
-credentials or local `.env` files to version control; `.gitignore` excludes
-them.
+Notes, file metadata, browser history, and personalization settings use the
+browser's `localStorage` through the shared storage interface.
 
-## Testing and quality checks
-
-No test, build, or lint commands are configured because there is no application
-code or tooling manifest. For basic repository inspection, run:
+## Quality check
 
 ```sh
-git status --short
-git ls-files
+npm run check
 ```
-
-## Project structure
-
-```text
-.
-├── .editorconfig
-├── .gitignore
-├── README.md
-└── docs/
-    ├── ARCHITECTURE.md
-    ├── CONTRIBUTING.md
-    ├── DEVELOPMENT.md
-    ├── INSTALLATION.md
-    ├── PROJECT_OVERVIEW.md
-    ├── README.md
-    ├── ROADMAP.md
-    └── USAGE.md
-```
-
-## Contributing
-
-The project-specific contribution process and coding standards are pending
-definition. For now, keep changes focused, document verified behavior, avoid
-committing secrets, and submit proposed changes for maintainer review. See
-[`docs/CONTRIBUTING.md`](docs/CONTRIBUTING.md).
-
-## Roadmap
-
-The first planned milestone is to confirm the project's purpose, scope, and
-intended technology choices with its maintainers. Further milestones depend on
-those decisions; see [`docs/ROADMAP.md`](docs/ROADMAP.md).
-
-## Documentation
-
-Start at [`docs/README.md`](docs/README.md) for the documentation index.
