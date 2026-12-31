@@ -1,0 +1,10 @@
+{
+  "name": "nexus-os",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node server.js",
+    "check": "node --check src/app.js && node --check src/window-manager.js && node --check src/desktop-services.js && node --check src/apps/file-manager.js && node --check src/apps/notes.js && node --check src/apps/terminal.js && node --check src/apps/settings.js && node --check src/apps/calculator.js && node --check src/apps/browser.js && node --check src/apps/text-editor.js && node --check src/apps/draw.js && node --check src/apps/music-player.js"
+  }
+}
